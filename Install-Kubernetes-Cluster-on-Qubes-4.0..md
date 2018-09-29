@@ -15,7 +15,10 @@ Unfortunately on Linux Minikube requires either [VirtualBox or KVM](https://kube
 Follow [Qubes documentation](https://www.qubes-os.org/doc/bind-dirs/) to make the right folders persistant between VM restart:
 ```
 sudo mkdir  /rw/config/qubes-bind-dirs.d
-sudo echo "binds+=( '/var/lib/docker', '/etc/kubernetes' )" > /rw/config/qubes-bind-dirs.d/50_user.conf
+sudo cat <<EOF > /rw/config/qubes-bind-dirs.d/50_user.conf
+echo binds+=( '/var/lib/docker' )
+echo binds+=( '/etc/kubernetes' ) 
+EOF
 ```
 
 # Install Rancher
@@ -38,7 +41,11 @@ Follow the Kubectl [install guide](https://kubernetes.io/docs/tasks/tools/instal
 
 Once cluster is deployed, create a ~/.kubectl/config file with the configuration and check with:
 ```
-kubectl cluster-info
+user@dev ~ % kubectl cluster-info
+Kubernetes master is running at https://localhost/k8s/clusters/c-79mtd
+KubeDNS is running at https://localhost/k8s/clusters/c-79mtd/api/v1/proxy/namespaces/kube-system/services/kube-dns
+
+
 ```
 
 Congratulation ! You're ready to use k8s. 
