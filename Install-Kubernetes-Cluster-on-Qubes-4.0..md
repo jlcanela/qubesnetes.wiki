@@ -49,3 +49,9 @@ KubeDNS is running at https://localhost/k8s/clusters/c-79mtd/api/v1/proxy/namesp
 ```
 
 Congratulation ! You're ready to use k8s. 
+
+# Reference
+
+https://fr.slideshare.net/gn00023040/all-the-troubles-you-get-into-when-setting-up-a-production-ready-kubernetes-cluster
+https://www.slideshare.net/gn00023040/a-million-ways-of-deploying-a-kubernetes-cluster
+
