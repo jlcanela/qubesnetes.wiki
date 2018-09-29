@@ -55,3 +55,8 @@ Congratulation ! You're ready to use k8s.
 https://fr.slideshare.net/gn00023040/all-the-troubles-you-get-into-when-setting-up-a-production-ready-kubernetes-cluster
 https://www.slideshare.net/gn00023040/a-million-ways-of-deploying-a-kubernetes-cluster
 
+# Clean all docker configuration
+
+```
+docker ps -q | xargs -n 1 docker stop && docker ps -aq | xargs -n 1 docker rm && docker images -q | xargs -n 1 docker rmi && docker volume ls -q | xargs -n 1 docker volume rm
+```
