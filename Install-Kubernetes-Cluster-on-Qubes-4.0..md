@@ -16,10 +16,10 @@ Follow [Qubes documentation](https://www.qubes-os.org/doc/bind-dirs/) to make th
 ```
 sudo mkdir  /rw/config/qubes-bind-dirs.d
 sudo cat <<EOF > /rw/config/qubes-bind-dirs.d/50_user.conf
-echo binds+=( '/var/lib/docker' )
-echo binds+=( '/var/lib/kubelet' )
-echo binds+=( '/var/lib/rancher' )
-echo binds+=( '/etc/kubernetes' ) 
+binds+=( '/var/lib/docker' )
+binds+=( '/var/lib/kubelet' )
+binds+=( '/var/lib/rancher' )
+binds+=( '/etc/kubernetes' ) 
 EOF
 ```
 
