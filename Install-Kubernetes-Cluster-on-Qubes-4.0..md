@@ -44,8 +44,6 @@ Once cluster is deployed, create a ~/.kubectl/config file with the configuration
 user@dev ~ % kubectl cluster-info
 Kubernetes master is running at https://localhost/k8s/clusters/c-79mtd
 KubeDNS is running at https://localhost/k8s/clusters/c-79mtd/api/v1/proxy/namespaces/kube-system/services/kube-dns
-
-
 ```
 
 Congratulation ! You're ready to use k8s. 
