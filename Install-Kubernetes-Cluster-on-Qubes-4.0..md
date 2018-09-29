@@ -59,4 +59,5 @@ https://www.slideshare.net/gn00023040/a-million-ways-of-deploying-a-kubernetes-c
 
 ```
 docker ps -q | xargs -n 1 docker stop && docker ps -aq | xargs -n 1 docker rm && docker images -q | xargs -n 1 docker rmi && docker volume ls -q | xargs -n 1 docker volume rm
+sudo rm -rf /etc/kubernetes/*
 ```
